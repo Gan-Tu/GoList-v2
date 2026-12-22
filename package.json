@@ -27,7 +27,7 @@
     "@firebase/rules-unit-testing": "^5.0.1",
     "firebase": "^12.0.0",
     "vitest": "^4.1.12",
-    "vite": "^6.4.5"
+    "vite": "^6.4.6"
   },
   "overrides": {
     "@firebase/firestore": {
